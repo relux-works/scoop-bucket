@@ -1,19 +1,19 @@
 {
-    "version": "0.14.0",
+    "version": "0.15.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/relux-works/curator/releases/download/v0.14.0/curator_0.14.0_windows_amd64.zip",
+            "url": "https://github.com/relux-works/curator/releases/download/v0.15.0/curator_0.15.0_windows_amd64.zip",
             "bin": [
                 "curator.exe"
             ],
-            "hash": "4a7f50c200f8466ddb1dfd0a765a07bab522fe4adaf31235b1a36e50bca95b59"
+            "hash": "85be71bda7359e3f71815ad74dc49b2f4325c99cc988d0f680cf3843ab8ebbf7"
         },
         "arm64": {
-            "url": "https://github.com/relux-works/curator/releases/download/v0.14.0/curator_0.14.0_windows_arm64.zip",
+            "url": "https://github.com/relux-works/curator/releases/download/v0.15.0/curator_0.15.0_windows_arm64.zip",
             "bin": [
                 "curator.exe"
             ],
-            "hash": "1aaa33c6a7dcbcd45a5fa1383330efcf4f494ea593a5560ba288c1a7c4d0aa3b"
+            "hash": "738786b6c9c72200ad8d8ee1e00ed41252a9fd30476894c227c87a7236da35db"
         }
     },
     "homepage": "https://github.com/relux-works/curator",
